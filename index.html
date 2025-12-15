@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Safeguard | Link Risk Analyzer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginScreen" class="login">
+  <h1>Safeguard</h1>
+  <p>Login to continue</p>
+  <input id="username" placeholder="Enter username">
+  <button onclick="login()">Login</button>
+</div>
+
+<!-- APP -->
+<div id="appScreen" class="hidden">
+
+<header class="navbar">
+  <h2>Safeguard</h2>
+  <span>Protect before you click</span>
+  <button class="logout" onclick="logout()">Logout</button>
+</header>
+
+<main class="app">
+
+<section class="scanner">
+  <h1>Analyze Any Link Instantly</h1>
+  <p>Visual explanation of what exists inside a link</p>
+  <textarea id="linkInput" placeholder="Paste a URL or suspicious message here..."></textarea>
+  <button onclick="analyze()">Analyze Link</button>
+</section>
+
+<section class="summary">
+  <div class="score risk">
+    <h3>Risk</h3>
+    <p id="riskPercent">0%</p>
+  </div>
+  <div class="score safe">
+    <h3>Safety</h3>
+    <p id="safePercent">100%</p>
+  </div>
+  <div class="score status">
+    <h3>Status</h3>
+    <p id="finalStatus">—</p>
+  </div>
+</section>
+
+<section class="analysis">
+  <h2>Link Structure Analysis</h2>
+  <div id="analysisGrid" class="analysis-grid"></div>
+</section>
+
+<section class="history">
+  <h3>Scan History</h3>
+  <button class="delete-btn" onclick="clearHistory()">Clear History</button>
+  <div id="historyList"></div>
+</section>
+
+</main>
+
+<footer>
+  Safeguard © 2025 | Cyber Safety Awareness Project
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
